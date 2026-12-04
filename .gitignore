@@ -31,6 +31,7 @@ phpmailer_debug.txt
 # Build output, packages
 node_modules/
 /synergy_react/dist/
+/synergy_react/dist-local/
 /synergy_react/dist_old/
 /synergy_react/.vite/
 /synergy_react/public/src/assets/public_html/

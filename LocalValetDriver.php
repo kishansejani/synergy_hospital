@@ -20,7 +20,7 @@ class LocalValetDriver extends \Valet\Drivers\BasicValetDriver
             return false;
         }
 
-        foreach ([$sitePath . $uri, $sitePath . '/synergy_react/dist' . $uri] as $file) {
+        foreach ([$sitePath . $uri, $sitePath . '/synergy_react/dist-local' . $uri] as $file) {
             if (is_file($file)) {
                 return $file;
             }

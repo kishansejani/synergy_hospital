@@ -16,6 +16,5 @@
 
 Admin panel: http://synergy_hospital.test/admin_panel/
 
-`npm run build` pachi http://synergy_hospital.test par build site chale chhe.
-Local build mate `.env.production.local` ma local URL set chhe; live mate build
-karta pahela e file kadhi nakhvi.
+`npm run build:local` pachi http://synergy_hospital.test par build site chale chhe.
+Live mate `npm run build` ([DEPLOY.md](DEPLOY.md)).
