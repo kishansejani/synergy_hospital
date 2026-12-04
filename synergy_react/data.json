@@ -1,0 +1,1813 @@
+{
+  "states": [
+    {
+      "id": "12",
+      "state_name": "Gujarat",
+      "state_code": "24",
+      "country_id": "101"
+    }
+  ],
+  "banners": [
+    {
+      "id": "de5d",
+      "title": "Mnagement",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763108076/Excelindocan/banners/lkxjvfxerb6zdnfhypdr.jpg"
+    },
+    {
+      "id": "0ae6",
+      "title": "Contact",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763108092/Excelindocan/banners/dzmsptfyjsiisd0yts53.jpg"
+    },
+    {
+      "id": "63bb",
+      "title": "About",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763108100/Excelindocan/banners/sza48jbw58rxzmutwylm.jpg"
+    },
+    {
+      "id": "ebee",
+      "title": "Technology",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763108118/Excelindocan/banners/hmme4ntrdqdpnoayrz3s.jpg"
+    },
+    {
+      "id": "0b90",
+      "title": "Vision & Mission",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763108130/Excelindocan/banners/ulvda0k8copfu2rt69bn.jpg"
+    },
+    {
+      "id": "799a",
+      "title": "Gallery",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763108217/Excelindocan/banners/dr29lsirsp4d4qwy2q4o.jpg"
+    }
+  ],
+  "clients": [
+    {
+      "id": "2a62",
+      "name": "Ford",
+      "logo": "https://res.cloudinary.com/kspatel/image/upload/v1763106841/Excelindocan/clients/upkb2ma8hbtpkmyualhn.png"
+    },
+    {
+      "id": "c679",
+      "name": "Tata",
+      "logo": "https://res.cloudinary.com/kspatel/image/upload/v1763106857/Excelindocan/clients/caejxqd2axxguz48mv6p.png"
+    },
+    {
+      "id": "0f6d",
+      "name": "Magna",
+      "logo": "https://res.cloudinary.com/kspatel/image/upload/v1763106870/Excelindocan/clients/gul9lmbyojqyfo5dhtyc.png"
+    },
+    {
+      "id": "36a6",
+      "name": "Mahindra",
+      "logo": "https://res.cloudinary.com/kspatel/image/upload/v1763106885/Excelindocan/clients/c9uwhfeixgjsxzvtgdyw.jpg"
+    },
+    {
+      "id": "e10e",
+      "name": "Rear Twist Beam",
+      "logo": "https://res.cloudinary.com/kspatel/image/upload/v1763106913/Excelindocan/clients/r3ivhk0tktpofzw3ogoe.jpg"
+    },
+    {
+      "id": "951f",
+      "name": "Front Control Member (FCM)",
+      "logo": "https://res.cloudinary.com/kspatel/image/upload/v1763106933/Excelindocan/clients/vtkailyv7uu2ywe0z0rq.jpg"
+    },
+    {
+      "id": "1691",
+      "name": "Lower Control Arm (LCA)",
+      "logo": "https://res.cloudinary.com/kspatel/image/upload/v1763106946/Excelindocan/clients/qmjzpu338n0fxfprcyoj.jpg"
+    }
+  ],
+  "slider": [
+    {
+      "id": "824f",
+      "name": "Slider 1",
+      "details": "Envisioning the Future of Surface Finishing Excellence",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105003/Excelindocan/xobnxq45pk480eat3ifb.jpg"
+    },
+    {
+      "name": "Slider 2",
+      "details": "Where Innovation Meets Precision — Excel Indo-Can Industries",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105064/Excelindocan/w8jczq9fnwm0qdht7r3l.jpg",
+      "id": "9680"
+    },
+    {
+      "id": "e0c2",
+      "name": "Slider 3",
+      "details": "Setting New Standards in CED & Liquid Coating Technology",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105085/Excelindocan/ahkepibcaikyskmnctde.jpg"
+    }
+  ],
+  "gallary": [
+    {
+      "id": "865a",
+      "number": "1",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105747/v8a8ratkl9s2b4e8r9st.jpg"
+    },
+    {
+      "id": "5e36",
+      "number": "2",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105776/fhrbvaqvtpaj3rke03vs.jpg"
+    },
+    {
+      "id": "152f",
+      "number": "3",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105789/wrzybedinpdc9lxsszsm.jpg"
+    },
+    {
+      "id": "3434",
+      "number": "4",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105801/toiwcrsnyrdtimeztrw9.jpg"
+    },
+    {
+      "id": "30c2",
+      "number": "5",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105971/tcdj1bsgiwtbsf7sdzl0.jpg"
+    },
+    {
+      "id": "e0aa",
+      "number": "6",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763105984/bxupbf1x5ldy4ly7wgr2.jpg"
+    },
+    {
+      "id": "3331",
+      "number": "7",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106001/yccpljb9uqazk9gwdyzt.jpg"
+    },
+    {
+      "id": "2539",
+      "number": "8",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106027/vdxapmspyuplcrcdj5un.jpg"
+    },
+    {
+      "id": "5ed5",
+      "number": "9",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106070/p0au39cpeos37axoz4il.jpg"
+    },
+    {
+      "id": "5358",
+      "number": "10",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106296/xvkgmvskh6qnjkj0lztj.jpg"
+    },
+    {
+      "id": "84ee",
+      "number": "11",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106152/axtqxxzuvtmexehlhhqc.jpg"
+    },
+    {
+      "id": "851b",
+      "number": "12",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106188/r4adj9fzx8joiwk4iiep.jpg"
+    },
+    {
+      "id": "ba5e",
+      "number": "13",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106206/xqitrbgoo7uesd6ve1gf.jpg"
+    },
+    {
+      "id": "a201",
+      "number": "14",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106234/sa5cdwpwcmfegz0romgn.jpg"
+    },
+    {
+      "id": "f986",
+      "number": "15",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106245/srjovdczcvkxkx9srizl.jpg"
+    },
+    {
+      "id": "8aea",
+      "number": "16",
+      "image": "https://res.cloudinary.com/kspatel/image/upload/v1763106257/envfpmkw4czkjwngofei.jpg"
+    }
+  ],
+  "inquiry": [
+    {
+      "id": "9065",
+      "firstName": "tryrykjkj",
+      "lastName": "rytry",
+      "email": "rtyrt@gmail.com",
+      "phone": "ytryry",
+      "company": "rtyrtytr",
+      "subject": "tytrrt",
+      "comment": "tyryrt"
+    }
+  ],
+  "cities": [
+    {
+      "id": "779",
+      "city_name": "Abrama",
+      "state_id": "12"
+    },
+    {
+      "id": "780",
+      "city_name": "Adalaj",
+      "state_id": "12"
+    },
+    {
+      "id": "781",
+      "city_name": "Adityana",
+      "state_id": "12"
+    },
+    {
+      "id": "782",
+      "city_name": "Advana",
+      "state_id": "12"
+    },
+    {
+      "id": "783",
+      "city_name": "Ahmedabad",
+      "state_id": "12"
+    },
+    {
+      "id": "784",
+      "city_name": "Ahwa",
+      "state_id": "12"
+    },
+    {
+      "id": "785",
+      "city_name": "Alang",
+      "state_id": "12"
+    },
+    {
+      "id": "786",
+      "city_name": "Ambaji",
+      "state_id": "12"
+    },
+    {
+      "id": "787",
+      "city_name": "Ambaliyasan",
+      "state_id": "12"
+    },
+    {
+      "id": "788",
+      "city_name": "Amod",
+      "state_id": "12"
+    },
+    {
+      "id": "789",
+      "city_name": "Amreli",
+      "state_id": "12"
+    },
+    {
+      "id": "790",
+      "city_name": "Amroli",
+      "state_id": "12"
+    },
+    {
+      "id": "791",
+      "city_name": "Anand",
+      "state_id": "12"
+    },
+    {
+      "id": "792",
+      "city_name": "Andada",
+      "state_id": "12"
+    },
+    {
+      "id": "793",
+      "city_name": "Anjar",
+      "state_id": "12"
+    },
+    {
+      "id": "794",
+      "city_name": "Anklav",
+      "state_id": "12"
+    },
+    {
+      "id": "795",
+      "city_name": "Ankleshwar",
+      "state_id": "12"
+    },
+    {
+      "id": "796",
+      "city_name": "Anklesvar INA",
+      "state_id": "12"
+    },
+    {
+      "id": "797",
+      "city_name": "Antaliya",
+      "state_id": "12"
+    },
+    {
+      "id": "798",
+      "city_name": "Arambhada",
+      "state_id": "12"
+    },
+    {
+      "id": "799",
+      "city_name": "Asarma",
+      "state_id": "12"
+    },
+    {
+      "id": "800",
+      "city_name": "Atul",
+      "state_id": "12"
+    },
+    {
+      "id": "801",
+      "city_name": "Babra",
+      "state_id": "12"
+    },
+    {
+      "id": "802",
+      "city_name": "Bag-e-Firdosh",
+      "state_id": "12"
+    },
+    {
+      "id": "803",
+      "city_name": "Bagasara",
+      "state_id": "12"
+    },
+    {
+      "id": "804",
+      "city_name": "Bahadarpar",
+      "state_id": "12"
+    },
+    {
+      "id": "805",
+      "city_name": "Bajipura",
+      "state_id": "12"
+    },
+    {
+      "id": "806",
+      "city_name": "Bajva",
+      "state_id": "12"
+    },
+    {
+      "id": "807",
+      "city_name": "Balasinor",
+      "state_id": "12"
+    },
+    {
+      "id": "808",
+      "city_name": "Banaskantha",
+      "state_id": "12"
+    },
+    {
+      "id": "809",
+      "city_name": "Bansda",
+      "state_id": "12"
+    },
+    {
+      "id": "810",
+      "city_name": "Bantva",
+      "state_id": "12"
+    },
+    {
+      "id": "811",
+      "city_name": "Bardoli",
+      "state_id": "12"
+    },
+    {
+      "id": "812",
+      "city_name": "Barwala",
+      "state_id": "12"
+    },
+    {
+      "id": "813",
+      "city_name": "Bayad",
+      "state_id": "12"
+    },
+    {
+      "id": "814",
+      "city_name": "Bechar",
+      "state_id": "12"
+    },
+    {
+      "id": "815",
+      "city_name": "Bedi",
+      "state_id": "12"
+    },
+    {
+      "id": "816",
+      "city_name": "Beyt",
+      "state_id": "12"
+    },
+    {
+      "id": "817",
+      "city_name": "Bhachau",
+      "state_id": "12"
+    },
+    {
+      "id": "818",
+      "city_name": "Bhanvad",
+      "state_id": "12"
+    },
+    {
+      "id": "819",
+      "city_name": "Bharuch",
+      "state_id": "12"
+    },
+    {
+      "id": "820",
+      "city_name": "Bharuch INA",
+      "state_id": "12"
+    },
+    {
+      "id": "821",
+      "city_name": "Bhavnagar",
+      "state_id": "12"
+    },
+    {
+      "id": "822",
+      "city_name": "Bhayavadar",
+      "state_id": "12"
+    },
+    {
+      "id": "823",
+      "city_name": "Bhestan",
+      "state_id": "12"
+    },
+    {
+      "id": "824",
+      "city_name": "Bhuj",
+      "state_id": "12"
+    },
+    {
+      "id": "825",
+      "city_name": "Bilimora",
+      "state_id": "12"
+    },
+    {
+      "id": "826",
+      "city_name": "Bilkha",
+      "state_id": "12"
+    },
+    {
+      "id": "827",
+      "city_name": "Billimora",
+      "state_id": "12"
+    },
+    {
+      "id": "828",
+      "city_name": "Bodakdev",
+      "state_id": "12"
+    },
+    {
+      "id": "829",
+      "city_name": "Bodeli",
+      "state_id": "12"
+    },
+    {
+      "id": "830",
+      "city_name": "Bopal",
+      "state_id": "12"
+    },
+    {
+      "id": "831",
+      "city_name": "Boria",
+      "state_id": "12"
+    },
+    {
+      "id": "832",
+      "city_name": "Boriavi",
+      "state_id": "12"
+    },
+    {
+      "id": "833",
+      "city_name": "Borsad",
+      "state_id": "12"
+    },
+    {
+      "id": "834",
+      "city_name": "Botad",
+      "state_id": "12"
+    },
+    {
+      "id": "835",
+      "city_name": "Cambay",
+      "state_id": "12"
+    },
+    {
+      "id": "836",
+      "city_name": "Chaklasi",
+      "state_id": "12"
+    },
+    {
+      "id": "837",
+      "city_name": "Chala",
+      "state_id": "12"
+    },
+    {
+      "id": "838",
+      "city_name": "Chalala",
+      "state_id": "12"
+    },
+    {
+      "id": "839",
+      "city_name": "Chalthan",
+      "state_id": "12"
+    },
+    {
+      "id": "840",
+      "city_name": "Chanasma",
+      "state_id": "12"
+    },
+    {
+      "id": "841",
+      "city_name": "Chandisar",
+      "state_id": "12"
+    },
+    {
+      "id": "842",
+      "city_name": "Chandkheda",
+      "state_id": "12"
+    },
+    {
+      "id": "843",
+      "city_name": "Chanod",
+      "state_id": "12"
+    },
+    {
+      "id": "844",
+      "city_name": "Chaya",
+      "state_id": "12"
+    },
+    {
+      "id": "845",
+      "city_name": "Chenpur",
+      "state_id": "12"
+    },
+    {
+      "id": "846",
+      "city_name": "Chhapi",
+      "state_id": "12"
+    },
+    {
+      "id": "847",
+      "city_name": "Chhaprabhatha",
+      "state_id": "12"
+    },
+    {
+      "id": "848",
+      "city_name": "Chhatral",
+      "state_id": "12"
+    },
+    {
+      "id": "849",
+      "city_name": "Chhota Udepur",
+      "state_id": "12"
+    },
+    {
+      "id": "850",
+      "city_name": "Chikhli",
+      "state_id": "12"
+    },
+    {
+      "id": "851",
+      "city_name": "Chiloda",
+      "state_id": "12"
+    },
+    {
+      "id": "852",
+      "city_name": "Chorvad",
+      "state_id": "12"
+    },
+    {
+      "id": "853",
+      "city_name": "Chotila",
+      "state_id": "12"
+    },
+    {
+      "id": "854",
+      "city_name": "Dabhoi",
+      "state_id": "12"
+    },
+    {
+      "id": "855",
+      "city_name": "Dadara",
+      "state_id": "12"
+    },
+    {
+      "id": "856",
+      "city_name": "Dahod",
+      "state_id": "12"
+    },
+    {
+      "id": "857",
+      "city_name": "Dakor",
+      "state_id": "12"
+    },
+    {
+      "id": "858",
+      "city_name": "Damnagar",
+      "state_id": "12"
+    },
+    {
+      "id": "859",
+      "city_name": "Deesa",
+      "state_id": "12"
+    },
+    {
+      "id": "860",
+      "city_name": "Delvada",
+      "state_id": "12"
+    },
+    {
+      "id": "861",
+      "city_name": "Devgadh Baria",
+      "state_id": "12"
+    },
+    {
+      "id": "862",
+      "city_name": "Devsar",
+      "state_id": "12"
+    },
+    {
+      "id": "863",
+      "city_name": "Dhandhuka",
+      "state_id": "12"
+    },
+    {
+      "id": "864",
+      "city_name": "Dhanera",
+      "state_id": "12"
+    },
+    {
+      "id": "865",
+      "city_name": "Dhangdhra",
+      "state_id": "12"
+    },
+    {
+      "id": "866",
+      "city_name": "Dhansura",
+      "state_id": "12"
+    },
+    {
+      "id": "867",
+      "city_name": "Dharampur",
+      "state_id": "12"
+    },
+    {
+      "id": "868",
+      "city_name": "Dhari",
+      "state_id": "12"
+    },
+    {
+      "id": "869",
+      "city_name": "Dhola",
+      "state_id": "12"
+    },
+    {
+      "id": "870",
+      "city_name": "Dholka",
+      "state_id": "12"
+    },
+    {
+      "id": "871",
+      "city_name": "Dholka Rural",
+      "state_id": "12"
+    },
+    {
+      "id": "872",
+      "city_name": "Dhoraji",
+      "state_id": "12"
+    },
+    {
+      "id": "873",
+      "city_name": "Dhrangadhra",
+      "state_id": "12"
+    },
+    {
+      "id": "874",
+      "city_name": "Dhrol",
+      "state_id": "12"
+    },
+    {
+      "id": "875",
+      "city_name": "Dhuva",
+      "state_id": "12"
+    },
+    {
+      "id": "876",
+      "city_name": "Dhuwaran",
+      "state_id": "12"
+    },
+    {
+      "id": "877",
+      "city_name": "Digvijaygram",
+      "state_id": "12"
+    },
+    {
+      "id": "878",
+      "city_name": "Disa",
+      "state_id": "12"
+    },
+    {
+      "id": "879",
+      "city_name": "Dungar",
+      "state_id": "12"
+    },
+    {
+      "id": "880",
+      "city_name": "Dungarpur",
+      "state_id": "12"
+    },
+    {
+      "id": "881",
+      "city_name": "Dungra",
+      "state_id": "12"
+    },
+    {
+      "id": "882",
+      "city_name": "Dwarka",
+      "state_id": "12"
+    },
+    {
+      "id": "883",
+      "city_name": "Flelanganj",
+      "state_id": "12"
+    },
+    {
+      "id": "884",
+      "city_name": "GSFC Complex",
+      "state_id": "12"
+    },
+    {
+      "id": "885",
+      "city_name": "Gadhda",
+      "state_id": "12"
+    },
+    {
+      "id": "886",
+      "city_name": "Gandevi",
+      "state_id": "12"
+    },
+    {
+      "id": "887",
+      "city_name": "Gandhidham",
+      "state_id": "12"
+    },
+    {
+      "id": "888",
+      "city_name": "Gandhinagar",
+      "state_id": "12"
+    },
+    {
+      "id": "889",
+      "city_name": "Gariadhar",
+      "state_id": "12"
+    },
+    {
+      "id": "890",
+      "city_name": "Ghogha",
+      "state_id": "12"
+    },
+    {
+      "id": "891",
+      "city_name": "Godhra",
+      "state_id": "12"
+    },
+    {
+      "id": "892",
+      "city_name": "Gondal",
+      "state_id": "12"
+    },
+    {
+      "id": "893",
+      "city_name": "Hajira INA",
+      "state_id": "12"
+    },
+    {
+      "id": "894",
+      "city_name": "Halol",
+      "state_id": "12"
+    },
+    {
+      "id": "895",
+      "city_name": "Halvad",
+      "state_id": "12"
+    },
+    {
+      "id": "896",
+      "city_name": "Hansot",
+      "state_id": "12"
+    },
+    {
+      "id": "897",
+      "city_name": "Harij",
+      "state_id": "12"
+    },
+    {
+      "id": "898",
+      "city_name": "Himatnagar",
+      "state_id": "12"
+    },
+    {
+      "id": "899",
+      "city_name": "Ichchhapor",
+      "state_id": "12"
+    },
+    {
+      "id": "900",
+      "city_name": "Idar",
+      "state_id": "12"
+    },
+    {
+      "id": "901",
+      "city_name": "Jafrabad",
+      "state_id": "12"
+    },
+    {
+      "id": "902",
+      "city_name": "Jalalpore",
+      "state_id": "12"
+    },
+    {
+      "id": "903",
+      "city_name": "Jambusar",
+      "state_id": "12"
+    },
+    {
+      "id": "904",
+      "city_name": "Jamjodhpur",
+      "state_id": "12"
+    },
+    {
+      "id": "905",
+      "city_name": "Jamnagar",
+      "state_id": "12"
+    },
+    {
+      "id": "906",
+      "city_name": "Jasdan",
+      "state_id": "12"
+    },
+    {
+      "id": "907",
+      "city_name": "Jawaharnagar",
+      "state_id": "12"
+    },
+    {
+      "id": "908",
+      "city_name": "Jetalsar",
+      "state_id": "12"
+    },
+    {
+      "id": "909",
+      "city_name": "Jetpur",
+      "state_id": "12"
+    },
+    {
+      "id": "910",
+      "city_name": "Jodiya",
+      "state_id": "12"
+    },
+    {
+      "id": "911",
+      "city_name": "Joshipura",
+      "state_id": "12"
+    },
+    {
+      "id": "912",
+      "city_name": "Junagadh",
+      "state_id": "12"
+    },
+    {
+      "id": "913",
+      "city_name": "Kadi",
+      "state_id": "12"
+    },
+    {
+      "id": "914",
+      "city_name": "Kadodara",
+      "state_id": "12"
+    },
+    {
+      "id": "915",
+      "city_name": "Kalavad",
+      "state_id": "12"
+    },
+    {
+      "id": "916",
+      "city_name": "Kali",
+      "state_id": "12"
+    },
+    {
+      "id": "917",
+      "city_name": "Kaliawadi",
+      "state_id": "12"
+    },
+    {
+      "id": "918",
+      "city_name": "Kalol",
+      "state_id": "12"
+    },
+    {
+      "id": "919",
+      "city_name": "Kalol INA",
+      "state_id": "12"
+    },
+    {
+      "id": "920",
+      "city_name": "Kandla",
+      "state_id": "12"
+    },
+    {
+      "id": "921",
+      "city_name": "Kanjari",
+      "state_id": "12"
+    },
+    {
+      "id": "922",
+      "city_name": "Kanodar",
+      "state_id": "12"
+    },
+    {
+      "id": "923",
+      "city_name": "Kapadwanj",
+      "state_id": "12"
+    },
+    {
+      "id": "924",
+      "city_name": "Karachiya",
+      "state_id": "12"
+    },
+    {
+      "id": "925",
+      "city_name": "Karamsad",
+      "state_id": "12"
+    },
+    {
+      "id": "926",
+      "city_name": "Karjan",
+      "state_id": "12"
+    },
+    {
+      "id": "927",
+      "city_name": "Kathial",
+      "state_id": "12"
+    },
+    {
+      "id": "928",
+      "city_name": "Kathor",
+      "state_id": "12"
+    },
+    {
+      "id": "929",
+      "city_name": "Katpar",
+      "state_id": "12"
+    },
+    {
+      "id": "930",
+      "city_name": "Kavant",
+      "state_id": "12"
+    },
+    {
+      "id": "931",
+      "city_name": "Keshod",
+      "state_id": "12"
+    },
+    {
+      "id": "932",
+      "city_name": "Kevadiya",
+      "state_id": "12"
+    },
+    {
+      "id": "933",
+      "city_name": "Khambhaliya",
+      "state_id": "12"
+    },
+    {
+      "id": "934",
+      "city_name": "Khambhat",
+      "state_id": "12"
+    },
+    {
+      "id": "935",
+      "city_name": "Kharaghoda",
+      "state_id": "12"
+    },
+    {
+      "id": "936",
+      "city_name": "Khed Brahma",
+      "state_id": "12"
+    },
+    {
+      "id": "937",
+      "city_name": "Kheda",
+      "state_id": "12"
+    },
+    {
+      "id": "938",
+      "city_name": "Kheralu",
+      "state_id": "12"
+    },
+    {
+      "id": "939",
+      "city_name": "Kodinar",
+      "state_id": "12"
+    },
+    {
+      "id": "940",
+      "city_name": "Kosamba",
+      "state_id": "12"
+    },
+    {
+      "id": "941",
+      "city_name": "Kundla",
+      "state_id": "12"
+    },
+    {
+      "id": "942",
+      "city_name": "Kutch",
+      "state_id": "12"
+    },
+    {
+      "id": "943",
+      "city_name": "Kutiyana",
+      "state_id": "12"
+    },
+    {
+      "id": "944",
+      "city_name": "Lakhtar",
+      "state_id": "12"
+    },
+    {
+      "id": "945",
+      "city_name": "Lalpur",
+      "state_id": "12"
+    },
+    {
+      "id": "946",
+      "city_name": "Lambha",
+      "state_id": "12"
+    },
+    {
+      "id": "947",
+      "city_name": "Lathi",
+      "state_id": "12"
+    },
+    {
+      "id": "948",
+      "city_name": "Limbdi",
+      "state_id": "12"
+    },
+    {
+      "id": "949",
+      "city_name": "Limla",
+      "state_id": "12"
+    },
+    {
+      "id": "950",
+      "city_name": "Lunavada",
+      "state_id": "12"
+    },
+    {
+      "id": "951",
+      "city_name": "Madhapar",
+      "state_id": "12"
+    },
+    {
+      "id": "952",
+      "city_name": "Maflipur",
+      "state_id": "12"
+    },
+    {
+      "id": "953",
+      "city_name": "Mahemdavad",
+      "state_id": "12"
+    },
+    {
+      "id": "954",
+      "city_name": "Mahudha",
+      "state_id": "12"
+    },
+    {
+      "id": "955",
+      "city_name": "Mahuva",
+      "state_id": "12"
+    },
+    {
+      "id": "956",
+      "city_name": "Mahuvar",
+      "state_id": "12"
+    },
+    {
+      "id": "957",
+      "city_name": "Makarba",
+      "state_id": "12"
+    },
+    {
+      "id": "958",
+      "city_name": "Makarpura",
+      "state_id": "12"
+    },
+    {
+      "id": "959",
+      "city_name": "Makassar",
+      "state_id": "12"
+    },
+    {
+      "id": "960",
+      "city_name": "Maktampur",
+      "state_id": "12"
+    },
+    {
+      "id": "961",
+      "city_name": "Malia",
+      "state_id": "12"
+    },
+    {
+      "id": "962",
+      "city_name": "Malpur",
+      "state_id": "12"
+    },
+    {
+      "id": "963",
+      "city_name": "Manavadar",
+      "state_id": "12"
+    },
+    {
+      "id": "964",
+      "city_name": "Mandal",
+      "state_id": "12"
+    },
+    {
+      "id": "965",
+      "city_name": "Mandvi",
+      "state_id": "12"
+    },
+    {
+      "id": "966",
+      "city_name": "Mangrol",
+      "state_id": "12"
+    },
+    {
+      "id": "967",
+      "city_name": "Mansa",
+      "state_id": "12"
+    },
+    {
+      "id": "968",
+      "city_name": "Meghraj",
+      "state_id": "12"
+    },
+    {
+      "id": "969",
+      "city_name": "Mehsana",
+      "state_id": "12"
+    },
+    {
+      "id": "970",
+      "city_name": "Mendarla",
+      "state_id": "12"
+    },
+    {
+      "id": "971",
+      "city_name": "Mithapur",
+      "state_id": "12"
+    },
+    {
+      "id": "972",
+      "city_name": "Modasa",
+      "state_id": "12"
+    },
+    {
+      "id": "973",
+      "city_name": "Mogravadi",
+      "state_id": "12"
+    },
+    {
+      "id": "974",
+      "city_name": "Morbi",
+      "state_id": "12"
+    },
+    {
+      "id": "975",
+      "city_name": "Morvi",
+      "state_id": "12"
+    },
+    {
+      "id": "976",
+      "city_name": "Mundra",
+      "state_id": "12"
+    },
+    {
+      "id": "977",
+      "city_name": "Nadiad",
+      "state_id": "12"
+    },
+    {
+      "id": "978",
+      "city_name": "Naliya",
+      "state_id": "12"
+    },
+    {
+      "id": "979",
+      "city_name": "Nanakvada",
+      "state_id": "12"
+    },
+    {
+      "id": "980",
+      "city_name": "Nandej",
+      "state_id": "12"
+    },
+    {
+      "id": "981",
+      "city_name": "Nandesari",
+      "state_id": "12"
+    },
+    {
+      "id": "982",
+      "city_name": "Nandesari INA",
+      "state_id": "12"
+    },
+    {
+      "id": "983",
+      "city_name": "Naroda",
+      "state_id": "12"
+    },
+    {
+      "id": "984",
+      "city_name": "Navagadh",
+      "state_id": "12"
+    },
+    {
+      "id": "985",
+      "city_name": "Navagam Ghed",
+      "state_id": "12"
+    },
+    {
+      "id": "986",
+      "city_name": "Navsari",
+      "state_id": "12"
+    },
+    {
+      "id": "987",
+      "city_name": "Ode",
+      "state_id": "12"
+    },
+    {
+      "id": "988",
+      "city_name": "Okaf",
+      "state_id": "12"
+    },
+    {
+      "id": "989",
+      "city_name": "Okha",
+      "state_id": "12"
+    },
+    {
+      "id": "990",
+      "city_name": "Olpad",
+      "state_id": "12"
+    },
+    {
+      "id": "991",
+      "city_name": "Paddhari",
+      "state_id": "12"
+    },
+    {
+      "id": "992",
+      "city_name": "Padra",
+      "state_id": "12"
+    },
+    {
+      "id": "993",
+      "city_name": "Palanpur",
+      "state_id": "12"
+    },
+    {
+      "id": "994",
+      "city_name": "Palej",
+      "state_id": "12"
+    },
+    {
+      "id": "995",
+      "city_name": "Pali",
+      "state_id": "12"
+    },
+    {
+      "id": "996",
+      "city_name": "Palitana",
+      "state_id": "12"
+    },
+    {
+      "id": "997",
+      "city_name": "Paliyad",
+      "state_id": "12"
+    },
+    {
+      "id": "998",
+      "city_name": "Pandesara",
+      "state_id": "12"
+    },
+    {
+      "id": "999",
+      "city_name": "Panoli",
+      "state_id": "12"
+    },
+    {
+      "id": "1000",
+      "city_name": "Pardi",
+      "state_id": "12"
+    },
+    {
+      "id": "1001",
+      "city_name": "Parnera",
+      "state_id": "12"
+    },
+    {
+      "id": "1002",
+      "city_name": "Parvat",
+      "state_id": "12"
+    },
+    {
+      "id": "1003",
+      "city_name": "Patan",
+      "state_id": "12"
+    },
+    {
+      "id": "1004",
+      "city_name": "Patdi",
+      "state_id": "12"
+    },
+    {
+      "id": "1005",
+      "city_name": "Petlad",
+      "state_id": "12"
+    },
+    {
+      "id": "1006",
+      "city_name": "Petrochemical Complex",
+      "state_id": "12"
+    },
+    {
+      "id": "1007",
+      "city_name": "Porbandar",
+      "state_id": "12"
+    },
+    {
+      "id": "1008",
+      "city_name": "Prantij",
+      "state_id": "12"
+    },
+    {
+      "id": "1009",
+      "city_name": "Radhanpur",
+      "state_id": "12"
+    },
+    {
+      "id": "1010",
+      "city_name": "Raiya",
+      "state_id": "12"
+    },
+    {
+      "id": "1011",
+      "city_name": "Rajkot",
+      "state_id": "12"
+    },
+    {
+      "id": "1012",
+      "city_name": "Rajpipla",
+      "state_id": "12"
+    },
+    {
+      "id": "1013",
+      "city_name": "Rajula",
+      "state_id": "12"
+    },
+    {
+      "id": "1014",
+      "city_name": "Ramod",
+      "state_id": "12"
+    },
+    {
+      "id": "1015",
+      "city_name": "Ranavav",
+      "state_id": "12"
+    },
+    {
+      "id": "1016",
+      "city_name": "Ranoli",
+      "state_id": "12"
+    },
+    {
+      "id": "1017",
+      "city_name": "Rapar",
+      "state_id": "12"
+    },
+    {
+      "id": "1018",
+      "city_name": "Sahij",
+      "state_id": "12"
+    },
+    {
+      "id": "1019",
+      "city_name": "Salaya",
+      "state_id": "12"
+    },
+    {
+      "id": "1020",
+      "city_name": "Sanand",
+      "state_id": "12"
+    },
+    {
+      "id": "1021",
+      "city_name": "Sankheda",
+      "state_id": "12"
+    },
+    {
+      "id": "1022",
+      "city_name": "Santrampur",
+      "state_id": "12"
+    },
+    {
+      "id": "1023",
+      "city_name": "Saribujrang",
+      "state_id": "12"
+    },
+    {
+      "id": "1024",
+      "city_name": "Sarigam INA",
+      "state_id": "12"
+    },
+    {
+      "id": "1025",
+      "city_name": "Sayan",
+      "state_id": "12"
+    },
+    {
+      "id": "1026",
+      "city_name": "Sayla",
+      "state_id": "12"
+    },
+    {
+      "id": "1027",
+      "city_name": "Shahpur",
+      "state_id": "12"
+    },
+    {
+      "id": "1028",
+      "city_name": "Shahwadi",
+      "state_id": "12"
+    },
+    {
+      "id": "1029",
+      "city_name": "Shapar",
+      "state_id": "12"
+    },
+    {
+      "id": "1030",
+      "city_name": "Shivrajpur",
+      "state_id": "12"
+    },
+    {
+      "id": "1031",
+      "city_name": "Siddhapur",
+      "state_id": "12"
+    },
+    {
+      "id": "1032",
+      "city_name": "Sidhpur",
+      "state_id": "12"
+    },
+    {
+      "id": "1033",
+      "city_name": "Sihor",
+      "state_id": "12"
+    },
+    {
+      "id": "1034",
+      "city_name": "Sika",
+      "state_id": "12"
+    },
+    {
+      "id": "1035",
+      "city_name": "Singarva",
+      "state_id": "12"
+    },
+    {
+      "id": "1036",
+      "city_name": "Sinor",
+      "state_id": "12"
+    },
+    {
+      "id": "1037",
+      "city_name": "Sojitra",
+      "state_id": "12"
+    },
+    {
+      "id": "1038",
+      "city_name": "Sola",
+      "state_id": "12"
+    },
+    {
+      "id": "1039",
+      "city_name": "Songadh",
+      "state_id": "12"
+    },
+    {
+      "id": "1040",
+      "city_name": "Suraj Karadi",
+      "state_id": "12"
+    },
+    {
+      "id": "1041",
+      "city_name": "Surat",
+      "state_id": "12"
+    },
+    {
+      "id": "1042",
+      "city_name": "Surendranagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1043",
+      "city_name": "Talaja",
+      "state_id": "12"
+    },
+    {
+      "id": "1044",
+      "city_name": "Talala",
+      "state_id": "12"
+    },
+    {
+      "id": "1045",
+      "city_name": "Talod",
+      "state_id": "12"
+    },
+    {
+      "id": "1046",
+      "city_name": "Tankara",
+      "state_id": "12"
+    },
+    {
+      "id": "1047",
+      "city_name": "Tarsali",
+      "state_id": "12"
+    },
+    {
+      "id": "1048",
+      "city_name": "Thangadh",
+      "state_id": "12"
+    },
+    {
+      "id": "1049",
+      "city_name": "Tharad",
+      "state_id": "12"
+    },
+    {
+      "id": "1050",
+      "city_name": "Thasra",
+      "state_id": "12"
+    },
+    {
+      "id": "1051",
+      "city_name": "Udyognagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1052",
+      "city_name": "Ukai",
+      "state_id": "12"
+    },
+    {
+      "id": "1053",
+      "city_name": "Umbergaon",
+      "state_id": "12"
+    },
+    {
+      "id": "1054",
+      "city_name": "Umbergaon INA",
+      "state_id": "12"
+    },
+    {
+      "id": "1055",
+      "city_name": "Umrala",
+      "state_id": "12"
+    },
+    {
+      "id": "1056",
+      "city_name": "Umreth",
+      "state_id": "12"
+    },
+    {
+      "id": "1057",
+      "city_name": "Un",
+      "state_id": "12"
+    },
+    {
+      "id": "1058",
+      "city_name": "Una",
+      "state_id": "12"
+    },
+    {
+      "id": "1059",
+      "city_name": "Unjha",
+      "state_id": "12"
+    },
+    {
+      "id": "1060",
+      "city_name": "Upleta",
+      "state_id": "12"
+    },
+    {
+      "id": "1061",
+      "city_name": "Utran",
+      "state_id": "12"
+    },
+    {
+      "id": "1062",
+      "city_name": "Uttarsanda",
+      "state_id": "12"
+    },
+    {
+      "id": "1063",
+      "city_name": "V.U. Nagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1064",
+      "city_name": "V.V. Nagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1065",
+      "city_name": "Vadia",
+      "state_id": "12"
+    },
+    {
+      "id": "1066",
+      "city_name": "Vadla",
+      "state_id": "12"
+    },
+    {
+      "id": "1067",
+      "city_name": "Vadnagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1068",
+      "city_name": "Vadodara",
+      "state_id": "12"
+    },
+    {
+      "id": "1069",
+      "city_name": "Vaghodia INA",
+      "state_id": "12"
+    },
+    {
+      "id": "1070",
+      "city_name": "Valbhipur",
+      "state_id": "12"
+    },
+    {
+      "id": "1071",
+      "city_name": "Vallabh Vidyanagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1072",
+      "city_name": "Valsad",
+      "state_id": "12"
+    },
+    {
+      "id": "1073",
+      "city_name": "Valsad INA",
+      "state_id": "12"
+    },
+    {
+      "id": "1074",
+      "city_name": "Vanthali",
+      "state_id": "12"
+    },
+    {
+      "id": "1075",
+      "city_name": "Vapi",
+      "state_id": "12"
+    },
+    {
+      "id": "1076",
+      "city_name": "Vapi INA",
+      "state_id": "12"
+    },
+    {
+      "id": "1077",
+      "city_name": "Vartej",
+      "state_id": "12"
+    },
+    {
+      "id": "1078",
+      "city_name": "Vasad",
+      "state_id": "12"
+    },
+    {
+      "id": "1079",
+      "city_name": "Vasna Borsad INA",
+      "state_id": "12"
+    },
+    {
+      "id": "1080",
+      "city_name": "Vaso",
+      "state_id": "12"
+    },
+    {
+      "id": "1081",
+      "city_name": "Veraval",
+      "state_id": "12"
+    },
+    {
+      "id": "1082",
+      "city_name": "Vidyanagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1083",
+      "city_name": "Vijalpor",
+      "state_id": "12"
+    },
+    {
+      "id": "1084",
+      "city_name": "Vijapur",
+      "state_id": "12"
+    },
+    {
+      "id": "1085",
+      "city_name": "Vinchhiya",
+      "state_id": "12"
+    },
+    {
+      "id": "1086",
+      "city_name": "Vinzol",
+      "state_id": "12"
+    },
+    {
+      "id": "1087",
+      "city_name": "Virpur",
+      "state_id": "12"
+    },
+    {
+      "id": "1088",
+      "city_name": "Visavadar",
+      "state_id": "12"
+    },
+    {
+      "id": "1089",
+      "city_name": "Visnagar",
+      "state_id": "12"
+    },
+    {
+      "id": "1090",
+      "city_name": "Vyara",
+      "state_id": "12"
+    },
+    {
+      "id": "1091",
+      "city_name": "Wadhwan",
+      "state_id": "12"
+    },
+    {
+      "id": "1092",
+      "city_name": "Waghai",
+      "state_id": "12"
+    },
+    {
+      "id": "1093",
+      "city_name": "Waghodia",
+      "state_id": "12"
+    },
+    {
+      "id": "1094",
+      "city_name": "Wankaner",
+      "state_id": "12"
+    },
+    {
+      "id": "1095",
+      "city_name": "Zalod",
+      "state_id": "12"
+    }
+  ],
+  "locations": [
+    {
+      "id": "1f6c",
+      "state_id": "12",
+      "city_id": "892",
+      "city_address": "Gondal Railway Station"
+    },
+    {
+      "id": "09c1",
+      "state_id": "12",
+      "city_id": "811",
+      "city_address": "Bardoli Mailn Road"
+    },
+    {
+      "id": "d965",
+      "state_id": "12",
+      "city_id": "783",
+      "city_address": "sdfdsfs"
+    },
+    {
+      "id": "1d69",
+      "state_id": "12",
+      "city_id": "786",
+      "city_address": "sadsadada"
+    },
+    {
+      "id": "f4e3",
+      "state_id": "12",
+      "city_id": "819",
+      "city_address": "fdsdfsfsdf"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
