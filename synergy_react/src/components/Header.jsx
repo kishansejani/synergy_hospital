@@ -908,8 +908,6 @@ const Header = () => {
 
         .info-card i { font-size: 26px; color: #1081e0; }
 
-        .info-card::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(31,6,255,0.05), transparent); transition: left 0.5s; }
-
         .info-card p { margin: 0; font-size: 15px; font-weight: 500; color: #0077CC; text-align: left; }
 
         .info-card strong { font-size: 14px; color: var(--dark); }
