@@ -1,0 +1,80 @@
+/*!
+ * Bootstrap-select v1.13.9 (https://developer.snapappointments.com/bootstrap-select)
+ *
+ * Copyright 2012-2019 SnapAppointments, LLC
+ * Licensed under MIT (https://github.com/snapappointments/bootstrap-select/blob/master/LICENSE)
+ */
+
+select.bs-select-hidden,
+.bootstrap-select > select.bs-select-hidden,
+select.customselect1 {
+  display: none !important;
+} 
+
+.bootstrap-select > .dropdown-toggle {
+	background-color:#ffffff !important;
+  position: relative;
+  margin-left:10px;
+  margin-bottom:10px;
+  border-radius:0px;
+  width:93%;
+  padding-left:10px;
+  font-family: 'Lato', sans-serif;
+	font-size: 14px;
+	letter-spacing: 0.5px;
+	word-spacing: 2px;
+  text-align: right;
+  white-space: nowrap;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+} 
+ 
+
+.bootstrap-select > .dropdown-toggle:hover .btn-default,
+.bootstrap-select > .dropdown-toggle > .btn-default:hover,
+.bootstrap-select > .dropdown-toggle:hover,
+.bootstrap-select > .dropdown-toggle:focus
+{
+	background-color: #14A2A3 !important; color:#fff !important; 
+	-webkit-box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+	-moz-box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+	box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);        
+}
+.bootstrap-select.bs-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 0 !important;
+  padding: 0 !important;
+}
+.bootstrap-select.bs-container .dropdown-menu {
+  z-index: 1060;
+} 
+.bootstrap-select .dropdown-toggle .caret {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  margin-top: -2px;
+  vertical-align: middle;
+} 
+.bootstrap-select .dropdown-menu.inner {
+  position: static;
+  float: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+} 
+/*# sourceMappingURL=bootstrap-select.css.map */
